@@ -4,7 +4,7 @@
 这是我的一个网页项目，是随跟一个课程一步一步做的
 
 ```html
-<p>hello word </p>
+<p>hello github </p>
 ```
 
 你需要注意一下几点：
